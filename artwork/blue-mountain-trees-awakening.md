@@ -1,6 +1,6 @@
 # Blue Mountain Trees Awakening in Morning Mist – A Study in Openness
 
-![Blue Mountain Trees Awakening in Morning Mist](https://render.pixels.com/images/rendered/square-product/small/images/artworkimages/mediumlarge/3/misty-blue-mountains-brent-larsen.jpg)
+![Blue Mountain Trees Awakening in Morning Mist](../thumbs/blue-mountain-trees-awakening.jpg)
 
 ## Collections
 
