@@ -12,7 +12,7 @@ Each entry belongs to one or more collections and links back to the storefront w
 
 ### Blue Mountain Trees Awakening in Morning Mist – A Study in Openness
 
-![Blue Mountain Trees Awakening](https://render.pixels.com/images/rendered/square-product/small/images/artworkimages/mediumlarge/3/misty-blue-mountains-brent-larsen.jpg)
+![Blue Mountain Trees Awakening](../thumbs/blue-mountain-trees-awakening.jpg)
 
 Layered mountains and morning mist suggest clarity emerging through openness and quiet observation.
 
